@@ -6,14 +6,6 @@
 
 You'll see an age gate first, because this is an alcohol brand. Click "Yes, I am 18 or older" to enter. You can place a demonstration order on The Collection page. No payment is taken and nothing is shipped.
 
-Velvet & Wild is a fictional premium South African craft-liqueur brand, built as a prototype to show how a small drinks business could be run day to day by an **AI Bu# Velvet & Wild
-
-**Smooth by nature. Wild by desire.**
-
-### [View the live site](https://wispy-union-dbdf.cindy-swig26.workers.dev)
-
-You'll see an age gate first, because this is an alcohol brand. Click "Yes, I am 18 or older" to enter. You can place a demonstration order on The Collection page. No payment is taken and nothing is shipped.
-
 Velvet & Wild is a fictional premium South African craft-liqueur brand, built as a prototype to demonstrate how a small business could operate through an integrated **AI Business Manager** that also functions as the owner's **personal executive assistant**.
 
 The project brings together a customer-facing website, an owner-facing management dashboard, a Telegram AI assistant, Google Calendar scheduling, automated notifications, business reporting and a Google Apps Script backend.
@@ -95,183 +87,235 @@ Both products are tracked separately in stock, production and sales.
 
 ## The AI Business Manager and personal executive assistant
 
-Onesiness Manager** that also works as the owner's **personal executive assistant**.
+One of the central ideas behind Velvet & Wild is that the business owner should not need to navigate several disconnected systems just to understand what is happening in the business.
 
-The whole system runs on free tools: no paid subscriptions, no paid APIs, no custom domain.
+The Telegram assistant acts as a conversational interface to the business-management system.
 
-> **Prototype notice:** Velvet & Wild is a fictional brand. No real orders, payments, deliveries or alcohol sales take place. Nothing is emailed to customers and no money moves.
+The owner can communicate in plain language, ask questions, request information, schedule tasks and receive operational notifications.
+
+It is designed to combine two roles:
+
+1. **Business Manager:** helping the owner monitor and organise business operations.
+2. **Personal Executive Assistant:** helping the owner manage appointments, reminders, daily priorities and meeting-related tasks.
+
+### Telegram assistant interface
+
+The assistant accepts natural-language queries and task requests.
+
+It can also respond to shortcuts such as:
+
+- `/status`
+- `/approvals`
+- `/today`
+- `/tasks`
+- `/brief`
+- `/ask`
+- `/demo`
+
+![Telegram assistant receiving queries and tasks](telegram%20boy%20assistant%20queries%20and%20tasks.png)
+
+### Personal executive assistant functionality
+
+The personal assistant workflow includes:
+
+- Calendar and agenda queries.
+- Scheduling meetings.
+- Moving meetings after confirmation.
+- Creating tasks and reminders.
+- Understanding natural-language dates such as "tomorrow", "Friday" or "in 2 hours".
+- Morning and evening briefings.
+- Meeting preparation.
+- Meeting notes and extraction of action items into tasks.
+
+### Google Calendar integration
+
+The assistant can schedule a meeting through Telegram and write the confirmed event to Google Calendar.
+
+For example, a request to schedule lunch with Dad can be submitted conversationally through Telegram. The resulting calendar event is then synchronised with Google Calendar.
+
+This demonstrates how a natural-language request can become an actual calendar entry rather than simply producing a conversational response.
+
+![Google Calendar showing the scheduled events](google%20calender%20schedules.png)
+
+### Automated reminders and notifications
+
+The assistant can also deliver reminders through Telegram.
+
+This includes scheduled reminders for practical activities such as courier-related follow-ups.
+
+![Telegram courier reminder](telegram%20courier%20reminder.png)
 
 ---
 
-## The products
+## Business management functionality
 
-| | Black Cherry No. 01 | Black Cherry No. 02 |
-|---|---|---|
-| Type | Craft liqueur | Alcohol-free edition |
-| Strength | 20% alc/vol, 500 ml | 0% alc/vol, 500 ml |
-| Recipe | Black cherry, rooibos, vanilla and botanical spice, steeped in neutral grain spirit | The same recipe, with an alcohol-free spirit alternative in place of the grain spirit |
+The business-management component is designed to support the everyday operational needs of a small product-based business.
 
-Both are tracked separately in stock, production and sales.
+### Stock and inventory
+
+- Finished bottle stock levels.
+- Ingredient stock levels.
+- Low-stock alerts.
+- Separate tracking of finished products and ingredients.
+- Ingredient availability checks across planned production batches.
+- Avoiding duplicate ingredient calculations when checking multiple planned batches.
+
+### Orders and financial administration
+
+- Order records.
+- Invoices.
+- Customer balances and outstanding amounts.
+- Supplier balances and amounts owed.
+- Recording goods received.
+- Recording payments.
+- Dispatch records.
+
+### Production and procurement
+
+- Finished batch records.
+- Planned production batches.
+- Ingredient requirements.
+- Procurement checks.
+- Purchase requests prepared for owner approval.
+
+### Customer enquiries
+
+- Customer enquiry handling.
+- Draft responses for enquiries.
+- Complaint identification and escalation to the owner.
+
+### Human approval for important actions
+
+The system is designed around human oversight.
+
+Purchases and refunds are only ever requested. The owner approves or rejects each request through a button in Telegram.
+
+The assistant is not intended to make significant financial decisions independently.
 
 ---
 
-## What it can do
+## The owner dashboard
 
-### For the owner (through Telegram)
+The owner dashboard provides a separate view of business activity.
 
-Talk to it in plain language, or use shortcuts such as `/status`, `/approvals`, `/today`, `/tasks`, `/brief`, `/ask` and `/demo`.
+It is a read-only page protected by a private key and is intended to give the owner a quick overview without having to ask the assistant for every piece of information.
 
-**Personal assistant**
-- Calendar: see the agenda, schedule meetings, move meetings (the one real action, which writes to Google Calendar after you confirm)
-- Tasks and reminders, with natural dates such as "tomorrow", "Friday" or "in 2 hours"
-- Morning and evening briefings, sent automatically
-- Meeting preparation and meeting notes, with action items extracted into tasks
+The dashboard includes:
 
-**Business manager**
-- Stock levels and low-stock alerts, split by finished bottles and ingredients
-- "Do we have enough for the next batch?" across every planned batch, without counting the same cherries twice
-- Orders, invoices, who owes us money and who we owe
-- Recording goods received, payments, dispatches and finished batches
-- Procurement checks that prepare purchase requests for the owner to approve
-- Customer enquiries: drafts replies, and flags complaints for the owner instead of answering them
+- Sales for the last 14 days.
+- Items requiring owner attention or approval.
+- Cash owed to the business.
+- Cash the business owes.
+- Recent orders.
+- Finished stock.
+- Production batches.
+- Today's agenda.
+- Open tasks.
+- Recent business activity.
 
-**Human approval for anything that matters**
-Purchases and refunds are only ever *requested*. The owner approves or rejects each one with a button in Telegram.
+The dashboard is intended to complement the Telegram assistant: Telegram provides the conversational interface, while the dashboard provides a visual overview of the business.
 
-### For customers (the website)
-Six pages: Home, Our Story, The Collection, The Craft, Journal and Contact. There is an age gate, South African alcohol-responsibility messaging, an order form for both bottles and a contact form.
-
-### For the owner (the dashboard)
-A read-only page, protected by a private key, showing sales for the last 14 days, what needs the owner's decision, cash owed and owing, recent orders, finished stock and batches, today's agenda, open tasks and recent activity.
+![Velvet & Wild owner dashboard](owner%20dashboars%20v%26v%20site.png)
 
 ---
 
-## How it works
+## Business reporting and visibility
+
+The reporting component demonstrates how business information can be presented in a more accessible format.
+
+Rather than relying only on individual records or conversational answers, the owner can review visual reports to understand business activity and monitor different areas of the operation.
+
+The following screenshots illustrate the reporting interface and its different report views.
+
+![Velvet & Wild business report 1](dashboard%20site%20v%26v%20report.png)
+
+![Velvet & Wild business report 2](dashboard%20site%20v%26v%20report%202.png)
+
+![Velvet & Wild business report 3](dashboard%20site%20v%26v%20report%203.png)
+
+![Velvet & Wild business report 4](dashboard%20site%20v%26v%20report%204.png)
+
+![Velvet & Wild business report 5](dashboard%20site%20v%26v%20report%205.png)
+
+---
+
+## How the workflows connect
+
+The project demonstrates several connected workflows.
+
+### 1. Customer reservation workflow
+
+1. A customer visits the Velvet & Wild website.
+2. The customer explores the collection.
+3. The customer submits a demonstration bottle reservation.
+4. The reservation is passed to the business backend.
+5. The owner receives a Telegram notification.
+
+### 2. Personal assistant and calendar workflow
+
+1. The owner sends a natural-language request to the Telegram assistant.
+2. The assistant interprets the request.
+3. The relevant scheduling action is processed.
+4. The confirmed event is written to Google Calendar.
+5. The event becomes visible in the owner's calendar.
+
+### 3. Reminder workflow
+
+1. The owner requests a reminder.
+2. The assistant processes the task and its scheduled time.
+3. The reminder is delivered through Telegram.
+
+### 4. Business oversight workflow
+
+1. Business information is maintained through the backend.
+2. The assistant provides conversational access to relevant information.
+3. The dashboard presents an overview of business activity.
+4. Reports provide additional visibility into the business.
+
+These workflows illustrate how a website, messaging interface, calendar, backend and dashboard can operate as connected parts of one business system.
+
+---
+
+## Technical implementation
+
+The project combines several technologies, each serving a specific purpose.
+
+| Technology | Role |
+|---|---|
+| HTML, CSS and JavaScript | Customer website and dashboard interfaces |
+| Cloudflare Workers | Telegram relay and website API proxy |
+| Google Apps Script | Business-management backend and workflow processing |
+| Google Sheets | Business data storage |
+| Google Calendar | Scheduling and calendar integration |
+| Telegram Bot API | Owner communication, task requests and notifications |
+| Gemini and Groq | AI response providers and fallback options |
+
+### Google Apps Script backend
+
+Google Apps Script provides the central business-management logic and connects the website, Telegram assistant, Google Sheets and Google Calendar.
+
+The backend is responsible for processing requests and coordinating the relevant operations.
+
+![Google Apps Script backend files](google%20apps%20script.png)
+
+### System architecture
 
 ```mermaid
 flowchart LR
   Owner([Owner]) <--> TG[Telegram bot]
   TG --> Relay[Cloudflare Worker<br/>Telegram relay]
   Relay --> GAS
+
   Customer([Customer]) --> Site[Website<br/>Cloudflare static files]
   Site --> API[Cloudflare Worker<br/>API proxy]
   API --> GAS
+
   Dash([Owner dashboard]) --> API
+
   subgraph Google
     GAS[Apps Script<br/>Business Manager] <--> Sheet[(Google Sheet<br/>19 tabs)]
     GAS <--> Cal[Google Calendar]
   end
+
   GAS -.fallback chain.-> LLM[Gemini, then Groq,<br/>then scripted answers]
-```
-
-**Rules first, AI second.** A set of ordered rules recognises what the owner is asking and picks a tool. The AI is only used when no rule matches, and to pull action items out of meeting notes.
-
-**Honesty rule.** Every reply is built from what the tools actually did, never from what an AI claims to have done. If nothing was changed, the reply says so.
-
-**Reliable by design**
-- Free AI providers are unreliable, so the router tries Gemini, then Groq, then a scripted answer, with daily limits and a cooldown after failures.
-- Google Apps Script answers webhooks with a redirect that Telegram treats as an error, so a small Cloudflare Worker answers Telegram immediately and passes the message on.
-- Updates are de-duplicated and processed one at a time, so a retry never causes
-
-# Intellectual Property, Proprietary Rights & Licence Notice
-
-**© 2026 Cindy Swigelaar. All Rights Reserved.**
-
-VELVET & WILD is an original proprietary brand and digital commerce project conceptualised and developed by Cindy Swigelaar.
-
-The project demonstrates an AI-operated online business model incorporating artificial intelligence, automated business operations, product management and human approval workflows.
-
-Although VELVET & WILD may be presented as a fictional or portfolio demonstration business, its original brand identity, creative assets, product designs, software implementations and associated materials remain proprietary.
-
-## Ownership & Copyright
-
-All original intellectual property associated with this project belongs to Cindy Swigelaar, subject to applicable intellectual property laws.
-
-This includes, but is not limited to:
-
-- The VELVET & WILD name and brand identity.
-- Original logos, branding elements and visual identity.
-- Product concepts, designs and presentation materials.
-- Product photography, promotional imagery and graphics.
-- Original written content, marketing materials and website copy.
-- Website designs, layouts and original interface elements.
-- Original software source code and technical implementations.
-- AI workflows, automation structures and proprietary configurations.
-- Project documentation and associated creative materials.
-
-Third-party software, components and assets remain the property of their respective rights holders and are subject to their applicable licences.
-
-## Public Portfolio Access
-
-This repository is intentionally public to allow recruiters, prospective employers, visitors and professional audiences to view, explore and evaluate the project.
-
-Public access is provided for:
-
-- Portfolio presentation and professional evaluation.
-- Viewing project demonstrations and screenshots.
-- Reviewing the technology stack and system architecture.
-- Understanding the AI-operated business model and human approval framework.
-
-**Public visibility does not constitute permission to copy, reproduce, redistribute, modify, commercially exploit or claim ownership of proprietary project materials.**
-
-## Restricted Use
-
-Without prior written permission from the rights holder, no individual, organisation or commercial entity is authorised to:
-
-- Copy, reproduce, appropriate or commercially exploit the VELVET & WILD brand or identity.
-- Adopt, register or use the VELVET & WILD name, logo or confusingly similar branding for another business, product or commercial venture.
-- Reproduce or redistribute proprietary product designs, photography, graphics or original written content.
-- Copy, modify, distribute, sublicense or commercially exploit proprietary source code and original implementations.
-- Replicate proprietary project materials, workflows or technical implementations for commercial use.
-- Present this project, its brand or its original materials as their own.
-- Misrepresent their products or services as originating from, affiliated with or authorised by VELVET & WILD.
-
-These restrictions apply regardless of whether the project is presented as a fictional business, portfolio demonstration or commercial concept.
-
-## Proprietary Licence — No Usage Rights Granted
-
-**This repository is NOT released under an open-source licence.**
-
-No MIT, Apache, GPL or other open-source licence is granted.
-
-No general licence or commercial usage rights are granted through public repository access.
-
-Unless expressly authorised in writing, no permission is granted to reproduce, modify, distribute, sublicense, commercially exploit or create derivative works from proprietary materials contained in this project.
-
-Viewing the repository for portfolio evaluation and professional reference is welcome. Reuse of protected materials is not authorised.
-
-Third-party components remain governed by their respective licences.
-
-## Brand Protection
-
-The VELVET & WILD name and associated brand identity are proprietary project assets.
-
-The fictional or demonstration status of the brand does not constitute permission for another party to adopt, appropriate, register or commercially exploit the identity.
-
-Unauthorised use of the name, branding or confusingly similar identifiers may infringe applicable trademark or other intellectual property rights, depending on the circumstances and applicable law.
-
-All rights relating to the brand are reserved.
-
-## Legal Rights & Enforcement
-
-Original creative works, software code, written materials, graphics, photography and other eligible intellectual property are protected under applicable intellectual property legislation.
-
-Unauthorised reproduction, distribution, commercial exploitation, misrepresentation or infringement of protected materials may result in appropriate legal action where permitted by applicable law.
-
-The rights holder reserves all available legal rights and remedies.
-
-## Permissions & Licensing Enquiries
-
-Any individual or organisation wishing to obtain permission to use, reproduce, adapt, distribute or commercially exploit protected VELVET & WILD materials must obtain prior written authorisation.
-
-**Rights Holder:** Cindy Swigelaar  
-**Project:** VELVET & WILD  
-**Email:** cindy.swig26@gmail.com
-
----
-
-**VIEWING IS WELCOME. UNAUTHORISED COPYING, BRAND APPROPRIATION, REPRODUCTION AND COMMERCIAL EXPLOITATION ARE NOT PERMITTED.**
-
-**© 2026 Cindy Swigelaar. All Rights Reserved.**
-
 
