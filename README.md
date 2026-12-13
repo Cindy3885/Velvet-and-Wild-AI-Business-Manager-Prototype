@@ -367,26 +367,6 @@ The backend is responsible for processing requests and coordinating the relevant
 
 ![Google Apps Script backend files](google%20apps%20script.png)
 
-### System architecture
-
-```mermaid
-flowchart LR
-  Owner([Owner]) <--> TG[Telegram bot]
-  TG --> Relay[Cloudflare Worker<br/>Telegram relay]
-  Relay --> GAS
-
-  Customer([Customer]) --> Site[Website<br/>Cloudflare static files]
-  Site --> API[Cloudflare Worker<br/>API proxy]
-  API --> GAS
-
-  Dash([Owner dashboard]) --> API
-
-  subgraph Google
-    GAS[Apps Script<br/>Business Manager] <--> Sheet[(Google Sheet<br/>19 tabs)]
-    GAS <--> Cal[Google Calendar]
-  end
-
-  GAS -.fallback chain.-> LLM[Gemini, then Groq,<br/>then scripted answers]
 
 # Intellectual Property, Proprietary Rights & Licence Notice
 
