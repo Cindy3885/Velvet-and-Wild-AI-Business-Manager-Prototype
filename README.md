@@ -196,6 +196,75 @@ The assistant is not intended to make significant financial decisions independen
 
 ## The owner dashboard
 
+## How it works
+
+```mermaid
+flowchart LR
+  Owner([Owner]) <--> TG[Telegram bot]
+  TG --> Relay[Cloudflare Worker<br/>Telegram relay]
+  Relay --> GAS
+  Customer([Customer]) --> Site[Website<br/>Cloudflare static files]
+  Site --> API[Cloudflare Worker<br/>API proxy]
+  API --> GAS
+  Dash([Owner dashboard]) --> API
+  subgraph Google
+    GAS[Apps Script<br/>Business Manager] <--> Sheet[(Google Sheet<br/>19 tabs)]
+    GAS <--> Cal[Google Calendar]
+  end
+  GAS -.fallback chain.-> LLM[Gemini, then Groq,<br/>then scripted answers]
+```
+
+**Rules first, AI second.** A set of ordered rules recognises what the owner is asking and picks a tool. The AI is only used when no rule matches, and to pull action items out of meeting notes.
+
+**Honesty rule.** Every reply is built from what the tools actually did, never from what an AI claims to have done. If nothing was changed, the reply says so.
+
+**Reliable by design**
+- Free AI providers are unreliable, so the router tries Gemini, then Groq, then a scripted answer, with daily limits and a cooldown after failures.
+- Google Apps Script answers webhooks with a redirect that Telegram treats as an error, so a small Cloudflare Worker answers Telegram immediately and passes the message on.
+- Updates are de-duplicated and processed one at a time, so a retry never causes a double action.
+
+**What is real and what is only bookkeeping**
+Approved purchases and refunds are recorded in the books only. No supplier is contacted and no payment is made. The calendar change is the one real external action.
+
+---
+
+## How it was built
+
+| Part | Technology | Cost |
+|---|---|---|
+| Brain and business logic | Google Apps Script (V8) | Free |
+| Data | Google Sheets (19 tabs) | Free |
+| Calendar | Google Calendar | Free |
+| Owner interface | Telegram bot | Free |
+| AI | Gemini and Groq free tiers, with a scripted fallback | Free |
+| Website and dashboard | Plain HTML, CSS and JavaScript on Cloudflare static hosting | Free |
+| Telegram relay and API proxy | Two small Cloudflare Workers | Free |
+
+**Built in phases**
+0. Google Sheet with seed data, Telegram bot and the AI router
+1. Business Manager and executive assistant
+2. Operations automation (procurement, receiving goods, payments, enquiries, daily checks)
+3. Website and owner dashboard
+4. Separate tracking for No. 02, batch completion, demo mode and polish
+
+**Design choices**
+- The system works by *header name* in the sheet, so a non-technical owner can add or reorder columns safely.
+- The AI Business Manager was designed and written with Claude (Anthropic), and checked with several hundred automated tests against a simulated Google environment during development.
+- The website is dark and editorial: black, charcoal, black cherry and burgundy with sparing champagne gold, set in Bodoni Moda and Jost.
+
+---
+
+## Security and safety
+
+- No secrets in the code. Tokens and keys live in Script properties and Cloudflare secrets.
+- Only the owner's Telegram chat is answered.
+- The Apps Script address never reaches the browser. A Worker holds it.
+- The API Worker only accepts requests from the site's own address, limits request size and passes on only known fields.
+- Website forms have a hidden bot trap, strict input checks, daily caps and protection against spreadsheet-formula injection.
+- The dashboard needs two secrets, and shows no email addresses or phone numbers.
+
+---
+
 The owner dashboard provides a separate view of business activity.
 
 It is a read-only page protected by a private key and is intended to give the owner a quick overview without having to ask the assistant for every piece of information.
