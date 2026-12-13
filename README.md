@@ -215,7 +215,7 @@ The dashboard includes:
 
 The dashboard is intended to complement the Telegram assistant: Telegram provides the conversational interface, while the dashboard provides a visual overview of the business.
 
-![Velvet & Wild owner dashboard](owner%20dashboars%20v%26v%20site.png)
+![Velvet & Wild owner dashboard](owner%20dashboard%20v%26v%20site.png)
 
 ---
 
