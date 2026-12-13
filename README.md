@@ -319,3 +319,90 @@ flowchart LR
 
   GAS -.fallback chain.-> LLM[Gemini, then Groq,<br/>then scripted answers]
 
+# Intellectual Property, Proprietary Rights & Licence Notice
+
+**© 2026 Cindy Swigelaar. All Rights Reserved.**
+
+Velvet & Wild is an original proprietary brand and digital commerce project conceptualised and developed by Cindy Swigelaar.
+
+## Ownership & Copyright
+
+All intellectual property associated with Velvet & Wild remains the exclusive property of Cindy Swigelaar, including, but not limited to:
+
+- Brand name, identity, visual direction and branding concepts.
+- Logos, graphics, product concepts and packaging designs.
+- Product names, descriptions, recipes and creative concepts.
+- Photography, visual assets and promotional material.
+- Original written content, copywriting and brand storytelling.
+- Website design, layouts, user interface and user experience.
+- Source code, application logic and custom functionality.
+- AI business management concepts, workflows and automation logic.
+- Business processes, system architecture and technical documentation.
+- All original project materials, designs and supporting assets.
+
+This includes all original work displayed in this public repository and associated live demonstrations.
+
+## Public Portfolio Access
+
+This repository is publicly accessible for portfolio presentation, demonstration, review and evaluation purposes.
+
+Public access does not constitute permission to copy, reproduce, redistribute, modify, commercially exploit or claim ownership of any part of this project.
+
+The project is published to demonstrate original creative, technical and development work. It is not being released as an open-source project.
+
+## Restricted Use
+
+Without prior written permission from Cindy Swigelaar, no individual, company or organisation may:
+
+- Copy or reproduce the Velvet & Wild brand, identity or original creative materials.
+- Reuse the website design, source code or custom-developed functionality.
+- Reproduce or adapt the product concepts, branding or packaging.
+- Redistribute any part of the project or its original assets.
+- Use the project, its content or its materials for commercial purposes.
+- Present any part of the work as their own original creation.
+- Create derivative works based on the proprietary brand or its original materials.
+- Remove, alter or obscure copyright notices or ownership references.
+
+## Proprietary Licence — No Usage Rights Granted
+
+**All Rights Reserved.**
+
+This project is not open source and is not distributed under the MIT, Apache, GNU General Public License (GPL), or any other open-source licence.
+
+No licence or usage rights are granted by making this repository publicly available.
+
+Viewing the repository, accessing the live demonstration or downloading publicly visible files does not transfer ownership or grant permission to reuse the work.
+
+Any permitted use must be agreed to in writing by the copyright owner before such use takes place.
+
+## Brand Protection
+
+Velvet & Wild is an original fictional premium South African craft-liqueur brand developed as part of an independent digital business management prototype.
+
+The brand identity, product concepts, creative direction and associated digital experience are original intellectual property.
+
+The fictional nature of the brand does not diminish or waive the intellectual property rights attached to its original creative and technical development.
+
+## Legal Rights & Enforcement
+
+Unauthorised copying, reproduction, distribution, commercial use or misrepresentation of this intellectual property may constitute copyright infringement or other unlawful use.
+
+All rights and remedies available under applicable intellectual property laws are expressly reserved.
+
+## Permissions & Licensing Enquiries
+
+For written permission, licensing enquiries, collaboration proposals or authorised use of any part of this project, please contact:
+
+**Copyright Owner:** Cindy Swigelaar  
+**Project:** VELVET & WILD  
+**Email:** cindy.swig26@gmail.com
+
+No permission should be assumed unless expressly granted in writing by the copyright owner.
+
+---
+
+**© 2026 Cindy Swigelaar. All Rights Reserved.**
+
+**VELVET & WILD — Proprietary Brand & Digital Commerce Project.**
+
+*Publicly displayed for portfolio demonstration. All original intellectual property remains protected and reserved.*
