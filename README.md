@@ -4,7 +4,7 @@
 
 ### [View the live site](https://wispy-union-dbdf.cindy-swig26.workers.dev)
 
-You'll see an age gate first, because this is an alcohol brand. Click "Yes, I am 18 or older" to enter. You can place a demonstration order on The Collection page. No payment is taken and nothing is shipped.
+You can place a demonstration order on The Collection page. No payment is taken and nothing is shipped. This is for demonstration purposes only.
 
 Velvet & Wild is a fictional premium South African craft-liqueur brand, built as a prototype to demonstrate how a small business could operate through an integrated **AI Business Manager** that also functions as the owner's **personal executive assistant**.
 
