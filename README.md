@@ -10,7 +10,7 @@ Velvet & Wild is a fictional premium South African craft-liqueur brand, built as
 
 The project brings together a customer-facing website, an owner-facing management dashboard, a Telegram AI assistant, Google Calendar scheduling, automated notifications, business reporting and a Google Apps Script backend.
 
-Rather than presenting AI as a chatbot that simply answers questions, the project explores how an AI-assisted business system can connect conversations to practical business workflows, retrieve operational information, organise tasks and support decision-making while retaining human approval for important actions.
+Rather than presenting AI as a chatbot that simply answers questions, the project explores how an AI-assisted business system can connect conversations to practical business workflows, retrieve operational information, organise tasks and support decision-making while retaining human approval for important actions. The AI Business Manager continuously monitors outstanding tasks, proactively alerting the owner to low stock, pending actions and anything requiring attention - keeping day-to-day operations largely automated, with human involvement mainly limited to reviewing and approving important decisions such as purchase orders and refunds.
 
 The whole system runs on free tools: no paid subscriptions, no paid APIs, no custom domain.
 
