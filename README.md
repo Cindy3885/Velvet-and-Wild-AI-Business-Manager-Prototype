@@ -6,7 +6,96 @@
 
 You'll see an age gate first, because this is an alcohol brand. Click "Yes, I am 18 or older" to enter. You can place a demonstration order on The Collection page. No payment is taken and nothing is shipped.
 
-Velvet & Wild is a fictional premium South African craft-liqueur brand, built as a prototype to show how a small drinks business could be run day to day by an **AI Business Manager** that also works as the owner's **personal executive assistant**.
+Velvet & Wild is a fictional premium South African craft-liqueur brand, built as a prototype to show how a small drinks business could be run day to day by an **AI Bu# Velvet & Wild
+
+**Smooth by nature. Wild by desire.**
+
+### [View the live site](https://wispy-union-dbdf.cindy-swig26.workers.dev)
+
+You'll see an age gate first, because this is an alcohol brand. Click "Yes, I am 18 or older" to enter. You can place a demonstration order on The Collection page. No payment is taken and nothing is shipped.
+
+Velvet & Wild is a fictional premium South African craft-liqueur brand, built as a prototype to demonstrate how a small business could operate through an integrated **AI Business Manager** that also functions as the owner's **personal executive assistant**.
+
+The project brings together a customer-facing website, an owner-facing management dashboard, a Telegram AI assistant, Google Calendar scheduling, automated notifications, business reporting and a Google Apps Script backend.
+
+Rather than presenting AI as a chatbot that simply answers questions, the project explores how an AI-assisted business system can connect conversations to practical business workflows, retrieve operational information, organise tasks and support decision-making while retaining human approval for important actions.
+
+The whole system runs on free tools: no paid subscriptions, no paid APIs, no custom domain.
+
+> **Prototype notice:** Velvet & Wild is a fictional brand. No real orders, payments, deliveries or alcohol sales take place. Nothing is emailed to customers and no money moves.
+
+---
+
+## The original concept
+
+Velvet & Wild began as a brand concept for a premium South African craft-liqueur business. The idea developed into something much bigger: a demonstration of how a small business could use AI and automation to manage both customer-facing and internal operations.
+
+The project was designed around two connected experiences:
+
+- **The customer experience:** a branded website where visitors can explore the products, learn about the brand and submit a bottle reservation.
+- **The owner's experience:** an AI-powered business management environment where the owner can interact through Telegram, manage tasks, receive notifications, review business information and access an operational dashboard.
+
+The aim was to demonstrate how different digital tools can work together as one connected business environment.
+
+![Original Velvet & Wild brand concept](velvet%20and%20wild%20idea%20concept.png)
+
+---
+
+## The customer-facing website
+
+The public-facing website provides the brand experience and customer journey.
+
+It includes six pages:
+
+- Home
+- Our Story
+- The Collection
+- The Craft
+- Journal
+- Contact
+
+The website includes:
+
+- An age-verification gate.
+- Product information and brand storytelling.
+- South African alcohol-responsibility messaging.
+- A demonstration bottle reservation form.
+- A customer contact form.
+- A consistent visual identity and premium brand presentation.
+
+![Velvet & Wild homepage](v%26v%20homepage.png)
+
+### Demonstration bottle reservation
+
+The Collection page allows a visitor to submit a demonstration reservation for one of the two fictional products.
+
+The reservation workflow demonstrates how a customer-facing action can connect to the business's internal notification system.
+
+The customer submits a reservation through the website. The system then sends a Telegram notification to the owner, making the reservation visible within the owner's existing communication channel.
+
+This demonstrates the connection between the website and the internal business-management environment without requiring a separate customer-management application for the demonstration.
+
+![Customer bottle reservation on the Velvet & Wild website](v%26v%20site%20reservation%20bottle.jpeg)
+
+![Telegram bottle reservation notification](telegram%20bottle%20reservation%20notification.png)
+
+---
+
+## The products
+
+| | Black Cherry No. 01 | Black Cherry No. 02 |
+|---|---|---|
+| Type | Craft liqueur | Alcohol-free edition |
+| Strength | 20% alc/vol, 500 ml | 0% alc/vol, 500 ml |
+| Recipe | Black cherry, rooibos, vanilla and botanical spice, steeped in neutral grain spirit | The same recipe, with an alcohol-free spirit alternative in place of the grain spirit |
+
+Both products are tracked separately in stock, production and sales.
+
+---
+
+## The AI Business Manager and personal executive assistant
+
+Onesiness Manager** that also works as the owner's **personal executive assistant**.
 
 The whole system runs on free tools: no paid subscriptions, no paid APIs, no custom domain.
 
