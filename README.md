@@ -367,6 +367,69 @@ The backend is responsible for processing requests and coordinating the relevant
 
 ![Google Apps Script backend files](google%20apps%20script.png)
 
+## Skills Demonstrated
+
+### Concept Creation & Brand Development
+- Original Business Concept Ideation & Development
+- Product Concept Creation
+- Brand Strategy & Development
+- Brand Identity & Naming
+- Creative Direction & Visual Identity
+- Brand Positioning & Storytelling
+- Product Design & Packaging Concepts
+- Market & Business Concept Research
+- Marketing Copywriting & Content Creation
+- Product Descriptions & Brand Messaging
+
+### Design & Digital Experience
+- Website Design & Development
+- UI/UX Design
+- Visual Design & Creative Layout
+- Responsive Web Design
+- Customer Journey Design
+- Front-End Development (HTML, CSS & JavaScript)
+- Interactive Forms & Customer Order Capture
+
+### AI & Intelligent Automation
+- AI Business Assistant Development
+- AI Integration & Prompt Engineering
+- Business Process Automation
+- Rule-Based Decision Routing
+- AI Provider Integration & Fallback Handling
+- Automated Notifications & Alerts
+- Workflow Design & Orchestration
+
+### Business Operations & Management Systems
+- Inventory & Stock Management
+- Low-Stock Monitoring & Alerts
+- Production & Procurement Workflows
+- Purchase Order Requests & Approval Processes
+- Customer Enquiry & Order Management
+- Task Management & Automated Reminders
+- Financial & Operational Reporting
+- Human-in-the-Loop Approval Systems
+
+### Software Integration & Technical Architecture
+- Google Apps Script Development
+- Google Sheets Integration & Data Management
+- Google Calendar Integration
+- Telegram Bot Development & Integration
+- REST API Integration
+- Webhook Handling
+- Cloudflare Workers
+- Cloud-Based Application Architecture
+- Data Flow & System Integration
+- Dashboard Development & Business Intelligence
+
+### Project Design & Problem Solving
+- End-to-End Digital Solution Design
+- Business Process Mapping
+- System Architecture & Workflow Planning
+- Automation Strategy
+- Operational Problem Solving
+- Designing for Minimal Human Intervention
+- Human Approval Controls & Responsible Automation
+
 
 # Intellectual Property, Proprietary Rights & Licence Notice
 
