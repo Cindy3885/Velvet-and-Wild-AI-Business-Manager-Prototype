@@ -112,7 +112,7 @@ It can also respond to shortcuts such as:
 - `/ask`
 - `/demo`
 
-![Telegram assistant receiving queries and tasks](telegram%20boy%20assistant%20queries%20and%20tasks.png)
+![Telegram assistant receiving queries and tasks](telegram%20bot%20assistant%20queries%20and%20tasks.png)
 
 ### Personal executive assistant functionality
 
